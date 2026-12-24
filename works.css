@@ -1,0 +1,48 @@
+.works { overflow: hidden; }
+.works main {
+  position: fixed;
+  inset: 0;
+  background: url("works%20background.png") center / cover no-repeat;
+}
+.stage { width: 100%; height: 100%; display: block; }
+.stage text { fill: var(--white); }
+
+/* navigation positions for this page's mockup */
+@media not all and (max-width: 700px) and (orientation: portrait) {
+  .works .nav { left: calc(56 * var(--n)); }
+  .works .nav a:nth-child(2) { left: calc(213.5 * var(--n)); letter-spacing: -0.037em; }
+  .works .nav a:nth-child(3) { left: calc(452 * var(--n)); letter-spacing: -0.04em; }
+}
+
+/* ---------- Heading ---------- */
+.stage .zahras {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: 111px;
+  letter-spacing: -0.031em;
+  animation: fade-in 1.2s ease both;
+}
+.stage .word {
+  font-size: 195px;
+  letter-spacing: -0.048em;
+  animation: fade-in 1.2s ease 0.5s both;     /* starts a little after "Zahra's" */
+}
+
+/* ---------- Computer buttons ---------- */
+.pc { cursor: pointer; outline: none; }
+.stage .pc text {
+  fill: #000000;
+  font-style: italic;
+  font-size: 27px;
+  letter-spacing: -0.035em;
+  text-anchor: middle;
+}
+.grow { transform-box: fill-box; transform-origin: center; transition: transform 0.25s ease; }
+.pc:hover .grow, .pc:focus-visible .grow { transform: scale(1.07); }
+
+.js .rise { opacity: 0; visibility: hidden; }
+.js .rise.play { animation: slide-up 0.6s ease-out forwards; }
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(40px); visibility: visible; }
+  to   { opacity: 1; transform: translateY(0); visibility: visible; }
+}
