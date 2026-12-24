@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zahra’s Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400;1,400&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="home">
+
+  <video class="bg-video" autoplay muted loop playsinline preload="auto" poster="poster.jpg" aria-hidden="true">
+    <source src="homescreen%20background%20video.mp4" type="video/mp4">
+  </video>
+
+  <!-- The canvas is 1920 x 1080, the same as the mockup, so every number below is in design pixels -->
+  <main>
+    <svg class="stage" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid meet">
+      <title>Zahra’s Portfolio</title>
+
+      <!-- dx values are the letter spacing taken from the mockup -->
+      <text class="zahras" x="369.2" y="444.5" dx="0 0 0 0 -2 -2.2 -2.2">Zahra’s</text>
+
+      <text class="portfolio" x="501.4" y="611.4" dx="0 0 4.3 -2 -3.9 2 0 -7.8 -0.8"><tspan>P</tspan><tspan>O</tspan><tspan>R</tspan><tspan>T</tspan><tspan>F</tspan><tspan>O</tspan><tspan>L</tspan><tspan>I</tspan><tspan>O</tspan></text>
+
+      <!-- I-beam text cursor -->
+      <g class="caret">
+        <path d="M1521.4 468.7h28.3 M1521.4 611.3h28.3 M1535 469.4l1.15 141.9"/>
+      </g>
+
+      <a class="btn" href="about.html">
+        <g class="rise"><g class="grow">
+          <rect x="362.1" y="878.7" width="263.4" height="113.4" rx="56.7"/>
+          <text x="390.7" y="949" dx="0 0.1 0 0 -0.9 0.5 0 -0.1">about me</text>
+        </g></g>
+      </a>
+
+      <a class="btn" href="works.html">
+        <g class="rise"><g class="grow">
+          <rect x="828.3" y="878.7" width="263.4" height="113.4" rx="56.7"/>
+          <text class="works" x="890.4" y="949.6" dx="0 1.4 2 1 0">works</text>
+        </g></g>
+      </a>
+
+      <a class="btn" href="contact.html">
+        <g class="rise"><g class="grow">
+          <rect x="1286.4" y="878.7" width="263.4" height="113.4" rx="56.7"/>
+          <text x="1337.9" y="950.8" dx="0 0 0 -1.8 -0.1 -0.4 -2">contact</text>
+        </g></g>
+      </a>
+    </svg>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
