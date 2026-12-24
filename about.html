@@ -4,11 +4,77 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About me | Zahra’s Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400;1,400&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="placeholder">
-  <!-- Placeholder: this page gets designed in a later step -->
-  <a href="index.html">home</a>
+<body>
+
+  <nav class="nav">
+    <a href="index.html">home</a>
+    <a href="works.html">works</a>
+    <a href="contact.html">contact</a>
+  </nav>
+
+  <!-- Numbers are design pixels from the 1920px wide mockup: x, y, w(idth), h(eight), s = text size -->
+  <div class="page">
+  <main class="canvas">
+    <h1 class="item text serif title" style="--x:71.1;--y:209.5;--s:162.4">About me</h1>
+
+    <div class="item logo" style="--x:480.0;--y:258.0;--w:960.0;--h:785.5">
+      <video autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback poster="zarius%20poster.jpg" aria-label="Zarius logo animation">
+        <source src="zarius.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <h2 class="item text serif wide nice fade" style="--x:130.3;--y:1268.2;--s:97.08">Nice to meet you!</h2>
+    <p class="item text wide name fade" style="--x:125.9;--y:1366.0;--s:43.44">my name is</p>
+
+    <div class="item art slide" style="--x:130.8;--y:1448.0;--w:822.3;--h:505.0">
+      <img src="zahra%20card.png" alt="Zahra’s ID card" style="left:-8.027%;top:-7.890%;width:117.396%">
+    </div>
+
+    <p class="item text para fade" style="--x:1041.8;--y:1283.3;--s:48;--w:814">
+      <span class="line just first">I’m a graphic designer from Jakarta, </span>
+      <span class="line">currently studying design at </span>
+      <span class="line">Indonesian Institute of Arts </span>
+      <span class="line just">Yogyakarta. Exploring and pouring my </span>
+      <span class="line just">creativity into design is something I </span>
+      <span class="line">have confidence in, but </span>
+      <span class="line just">willing to expand my knowledge and </span>
+      <span class="line just">skills through more experience to </span>
+      <span class="line just">come. My passion however doesn’t </span>
+      <span class="line just">stop at design, I love films, music, and </span>
+      <span class="line">debate. </span>
+      <span class="line gap"> </span>
+      <span class="line">I’m excited to work and build </span>
+      <span class="line">connections with new people everyday! </span>
+    </p>
+
+    <div class="item art slide" style="--x:158.7;--y:2101.0;--w:556.0;--h:1040.0">
+      <img src="skill%20card.png" alt="Education: 2023 to present, Indonesia Institute of the Arts Yogyakarta, Visual Communications Design; 2025 to 2026, exchange student, Seoul National University, Design. Experience: 2022, design intern, Kidzania Jakarta. Languages: Indonesian native, English expert, French basic" style="left:-6.523%;top:-5.658%;width:117.019%">
+    </div>
+
+    <p class="item text programs-label fade" style="--x:159.6;--y:3200.7;--s:48">programs</p>
+    <div class="item art slide" style="--x:163.0;--y:3259.5;--w:502.0;--h:105.0">
+      <img src="programs.png" alt="After Effects, Photoshop, Illustrator, Clip Studio Paint" style="left:-6.094%;top:-20.877%;width:120.537%">
+    </div>
+
+    <p class="item text business-label fade" style="--x:1041.4;--y:2216.2;--s:48">my business card</p>
+
+    <div class="item business fade" style="--x:1035.0;--y:2316.0;--w:791.0;--h:448.0">
+      <button class="flip" type="button" aria-pressed="false" aria-label="Flip business card">
+        <span class="flip-inner">
+          <span class="face front"><img src="black%20business%20card.png" alt="Business card front: Zarius logo, motion design, graphic design, illustration" style="left:-7.403%;top:-15.856%;width:122.027%"></span>
+          <span class="face back"><img src="white%20business%20card.png" alt="Business card back: Zahra K, +82 10 8199 6843, +62 851 394 83843, arundayakurniawan@gmail.com, based in Yogyakarta" style="left:-8.101%;top:-15.267%;width:122.027%"></span>
+        </span>
+      </button>
+    </div>
+  </main>
+  </div>
+
+  <script src="about.js"></script>
 </body>
 </html>
