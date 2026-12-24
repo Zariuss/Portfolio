@@ -13,15 +13,11 @@ const buttons = document.querySelectorAll('.rise');
 
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
-// Autoplay and loop. Phones only allow this for muted, inline video
-video.muted = true;
-const playVideo = () => { if (video.paused) video.play().catch(() => {}); };
+// Keep the video looping (some phones block autoplay until the first tap)
+const playVideo = () => video.play().catch(() => {});
 playVideo();
-video.addEventListener('canplay', playVideo);
+document.addEventListener('pointerdown', playVideo, { once: true });
 window.addEventListener('pageshow', playVideo);
-document.addEventListener('visibilitychange', playVideo);
-// If the phone still blocks it (e.g. Low Power Mode), start on the first touch
-['touchstart', 'touchend', 'click'].forEach(e => document.addEventListener(e, playVideo, { passive: true }));
 
 // On tall phone screens, trim the empty sides so the design isn't tiny
 function fitStage() {
