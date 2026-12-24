@@ -22,7 +22,11 @@ html, body {
   width: 100%;
   height: 100%;
 }
-.bg-video { object-fit: cover; }
+.bg-video { object-fit: cover; pointer-events: none; }
+
+/* hide the play button that phones draw over a paused video */
+.bg-video::-webkit-media-controls { display: none !important; }
+.bg-video::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; }
 
 .stage text {
   fill: var(--white);
