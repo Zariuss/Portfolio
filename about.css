@@ -48,7 +48,7 @@ img { display: block; max-width: none; user-select: none; -webkit-user-drag: non
   position: relative;
   height: calc(3607.55 * var(--u));
   overflow: hidden;
-  background: url("about%20me%20background.png") top center / 100% 100% no-repeat;
+  background: url("about%20me%20background.webp") top center / 100% 100% no-repeat;
 }
 .item {
   position: absolute;
